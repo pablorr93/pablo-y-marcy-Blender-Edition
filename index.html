@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#2496ed" />
+    <title>Pablo &amp; Marcy · Blender Edition</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 29 3 16C-6 5 8-3 16 7 24-3 38 5 29 16Z' fill='%23ff4145' stroke='%23122b56' stroke-width='2'/%3E%3C/svg%3E"
+    />
+    <link rel="preload" href="./portada.webp" as="image" media="(min-aspect-ratio:1.26)" />
+    <script type="module" crossorigin src="./assets/index-BxgkNT7u.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CPsQ0sQZ.css">
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Aventura tridimensional de Pablo y Marcy"></canvas>
+    <main id="menu">
+      <div class="cover"></div>
+      <div id="dust"></div>
+      <section class="title">
+        <img src="./logo.webp" alt="Pablo &amp; Marcy" draggable="false" />
+        <strong class="edition">Blender Edition</strong>
+        <button class="main play" data-go="hero"><i data-icon="play"></i><span>Jugar</span></button>
+        <button class="main blue" data-go="worlds"><i data-icon="map"></i>Mundos</button>
+      </section>
+      <div class="tools">
+        <button class="round" data-go="sound" aria-label="Silenciar"><i data-icon="sound"></i></button>
+        <button class="round" data-go="options" aria-label="Ajustes"><i data-icon="gear"></i></button>
+        <button class="round full" data-go="full" aria-label="Pantalla completa">
+          <i data-icon="full"></i>
+        </button>
+      </div>
+      <button class="small help" data-go="controls"><i data-icon="pad"></i>Controles</button>
+    </main>
+    <section id="hud" hidden>
+      <div class="stats">
+        <div class="avatar"></div>
+        <div class="vitals">
+          <b id="name"></b>
+          <div id="life"></div>
+        </div>
+        <div class="coins"><i data-icon="coin"></i><b id="count"></b></div>
+        <div id="gem"><i data-icon="gem"></i></div>
+      </div>
+      <div class="tools">
+        <button class="round" data-go="switch" aria-label="Cambiar personaje">
+          <i data-icon="switch"></i>
+        </button>
+        <button class="round" data-go="pause" aria-label="Pausa"><i data-icon="pause"></i></button>
+      </div>
+      <div id="danger" hidden>
+        <span></span>
+        <div><b></b></div>
+      </div>
+      <div id="award"></div>
+      <div id="wing" hidden><b></b></div>
+      <div id="hint"></div>
+      <div id="flash"></div>
+      <div id="love">♥</div>
+      <div id="touch">
+        <div id="stick"><div></div></div>
+        <button data-key="form" aria-pressed="false" aria-label="Transformar a los dos">
+          <svg viewBox="0 0 52 52" fill="currentColor">
+            <ellipse cx="9" cy="21" rx="5.6" ry="7.7" transform="rotate(-24 9 21)" />
+            <ellipse cx="20" cy="12" rx="5.7" ry="8" />
+            <ellipse cx="33" cy="12" rx="5.7" ry="8" />
+            <ellipse cx="44" cy="21" rx="5.6" ry="7.7" transform="rotate(24 44 21)" />
+            <path d="M26 22C17 22 5 38 11 44Q14 48 21 45Q26 43 31 45Q42 49 43 40C43 35 33 22 26 22Z" />
+          </svg>
+        </button>
+        <button data-key="jump" aria-label="Saltar"><i data-icon="jump"></i></button>
+        <button data-key="hit" aria-label="Atacar"><i data-icon="hit"></i></button>
+        <button data-key="dash" aria-label="Esquivar"><i data-icon="dash"></i></button>
+        <button data-key="use" aria-label="Cooperar"><i data-icon="heart"></i></button>
+      </div>
+    </section>
+    <div id="layer" hidden></div>
+  </body>
+</html>
